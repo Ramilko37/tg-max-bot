@@ -1,0 +1,17 @@
+{
+  "channels": [
+    {
+      "telegramChannelId": -1001234567890,
+      "maxChatId": "your_max_chat_id",
+      "maxBotToken": "",
+      "enabled": true
+    }
+  ],
+  "retry": {
+    "maxAttempts": 3,
+    "delayMs": 2000
+  },
+  "polling": {
+    "allowedUpdates": ["channel_post"]
+  }
+}
